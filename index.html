@@ -3,140 +3,160 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fast Food Paradice - Las Mejores Comidas Rápidas</title>
+    <title>Fast Food Paradice-  Las Mejores Comidas Rápidas</title>
     <link rel="stylesheet" href="./CSS/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
-    <!------Encabezado de pie de Pagina---->
+    <!----Encabezado de pie de Pagina---->
     <header>
         <nav class="navbar">
-            <div class="logo">
-                <h1>🍔 Fast Paradise</h1>
+            <div class="Logo">
+                <h1>🍔 Fast Paradice</h1>
             </div>
             <ul class="nav-links">
                 <li><a href="#Inicio">Inicio</a></li>
                 <li><a href="#menu">Menú</a></li>
-                <li><a href="#Promociones">Promocion</a></li>
-                <li><a href="#Contacto">Contacto</a></li>
+                <li><a href="#Promociones">Promociones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#carrito" class="cart-link">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cart-count" class="cart-count">0</span></a></li>
+                
             </ul>
+            <div class="nav-icons">
+            </div>     
         </nav>
     </header>
-    <!-----Seccion del hero----->
+    <!----seccion del hero-->
     <section id="Inicio" class="hero">
-        <div class="hero-content">
-            <h2>Bienvenido  Fast Food Paradise</h2>
-            <p>Las mejores hambuerguesas, pizzas y mas en la ciudad de Barranquilla</p>
-            <button class="cta-button">Ordena Ahora</button>
+        <div clas="hero-content">
+            <h2>Bienvenido a Fast Food Paradise</h2>
+            <p>Las mejores hamburguesas, pizzas y mas en la ciudad</p>
+            <button class="cta-button">Ordena Ahora</button>    
         </div>
+        
     </section>
-        <!---Seccion de Menu--->
-        <section id="menu" class="menu-section">
-            <h2 class="section-title">Nuestro Menu</h2>
-            <div class="menu-grid">
-                <!---Hamburguesa--->
-                <div class="menu-card">
-                    <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDN8fGhhbWJ1cmd1ZXNhfGVufDB8fDB8fHww" alt="Hamburguesa Desliciosa">
+    <!---Seccion de Menu-->
+    <section id="menu" class="menu-section">
+        <h2 class="section-title">Nuestro Menu</h2>
+        <div class="menu-grid">
+            <!--Hamburguesa-->
+            <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDN8fGhhbWJ1cmd1ZXNhfGVufDB8fDB8fHww"alt="hamburguesa Deliciosa">
                     <div class="card-content">
-                        <h3>Hambuergasa Clasica</h3>
-                        <p>Carne 100% res, queso cheddar, lechuga, tomate y nuestra salsa especial</p>
-                        <span class="price">$15.000</span>
-                        <button class="order-btn">Agregar al carrito</button>
+                        <h3>Hamburguesa Clasica</h3>
+                        <p>Carne 100% res, queso cheddar, lechuga, totame y nuestra salsa especial.</p>
+                        <span class="Price">$20.000</span>
+                        <button class="order-btn">Agregar al Carrito</button>
                     </div>
                 </div>
-                <!---Pizza--->
+
+                <!--Pizzas-->
                 <div class="menu-card">
-                    <img src="https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cGl6emF8ZW58MHx8MHx8fDA%3D" alt="Desliciosa Pizza">
+                    <img src="https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cGl6emF8ZW58MHx8MHx8fDA%3D" alt="Pizza Deliciosa">
                     <div class="card-content">
                         <h3>Pizza Suprema</h3>
-                        <p>Pepperoni, Champiñones, cebollin, Extra de queso mozarella</p>
-                        <span class="price">$9.000</span>
-                        <button class="order-btn">Agregar al carrito</button>
+                        <p>Pepperoni, Champiñones, Cebolla, Extra de queso mozarella.</p>
+                        <span class="Price">$20.000</span>
+                        <button class="order-btn">Agregar al Carrito</button>
                     </div>
                 </div>
-                <!--Hod Dog-->
+
+                <!--Hog Dog-->
                 <div class="menu-card">
-                    <img src="https://images.unsplash.com/photo-1638368593249-7cadb261e8b3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aG90JTIwZG9nfGVufDB8fDB8fHww" alt="Deslicioso Hot Dog">
+                    <img src="https://images.unsplash.com/photo-1638368593249-7cadb261e8b3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aG90JTIwZG9nfGVufDB8fDB8fHww" alt="Hog dog Exquisito">
                     <div class="card-content">
-                        <h3>Hot Dog </h3>
-                        <p>Salchicha, cebolla Caramelizada, piña melada, Salsa especial de la casa</p>
-                        <span class="price">$12.000</span>
-                        <button class="order-btn">Agregar al carrito</button>
+                        <h3>Hog Dog Especial</h3>
+                        <p>Salchicha Premium, Cebolla Caramelizada, Salsa especial de la casa.</p>
+                        <span class="Price">$10.000</span>
+                        <button class="order-btn">Agregar al Carrito</button>
                     </div>
                 </div>
+            
                 <!--Papas fritas-->
                 <div class="menu-card">
-                    <img src="https://images.unsplash.com/photo-1647705195905-671a25be159d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDd8fHBhcGFzJTIwYSUyMGxhJTIwZnJhbmNlc2F8ZW58MHx8MHx8fDA%3D" alt="Desliciosas Papas Fritas">
+                    <img src="https://images.unsplash.com/photo-1647705195905-671a25be159d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDd8fHBhcGFzJTIwYSUyMGxhJTIwZnJhbmNlc2F8ZW58MHx8MHx8fDA%3D" alt="Papas Deliciosa">
                     <div class="card-content">
-                        <h3>Papas papotas</h3>
-                        <p>Crujientes, Papas doradas, con sal marina, opciones de salsa</p>
-                        <span class="price">$8.000</span>
-                        <button class="order-btn">Agregar al carrito</button>
+                        <h3>Papas fritas</h3>
+                        <p>Crujientes, papas doradas, con sal marina, opciones de salsas.</p>
+                        <span class="Price">$15.000</span>
+                        <button class="order-btn">Agregar al Carrito</button>
                     </div>
                 </div>
-                <!--Pollo Frito-->
+
+                <!--Pollo frito-->
                 <div class="menu-card">
-                    <img src="https://plus.unsplash.com/premium_photo-1683139918895-06f8f3b9939e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8cG9sbG8lMjBmcml0b3xlbnwwfHwwfHx8MA%3D%3D" alt="Desliciosa Pollo Frito">
+                    <img src="https://plus.unsplash.com/premium_photo-1683139918895-06f8f3b9939e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8cG9sbG8lMjBmcml0b3xlbnwwfHwwfHx8MA%3D%3D" alt="Pollo frito Delicioso">
                     <div class="card-content">
-                        <h3>Super Pollo frito</h3>
-                        <p>Pollo crujiente, cuatro porciones, Salsa especial, una porcion de papas</p>
-                        <span class="price">$18.000</span>
-                        <button class="order-btn">Agregar al carrito</button>
+                        <h3>Pollo Frito</h3>
+                        <p>Crujientes, papas doradas, con sal marina, opciones de salsas.</p>
+                        <span class="Price">$15.000</span>
+                        <button class="order-btn">Agregar al Carrito</button>
                     </div>
                 </div>
-                <!---Tacos-->
+
+                <!--Tacos mexicanos-->
                 <div class="menu-card">
-                    <img src="https://plus.unsplash.com/premium_photo-1664476631037-87a2714dd04e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8dGFjb3N8ZW58MHx8MHx8fDA%3D" alt="Desliciosos Tacos">
+                    <img src="https://plus.unsplash.com/premium_photo-1664476631037-87a2714dd04e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8dGFjb3N8ZW58MHx8MHx8fDA%3D"alt="Tacos mexicanos Deliciosos">
                     <div class="card-content">
-                        <h3>Tacos Mexicano</h3>
-                        <p>Tres tacos, con carne de res, cilantro, cebolla, y salsa picante</p>
-                        <span class="price">$20.000</span>
-                        <button class="order-btn">Agregar al carrito</button>
+                        <h3>Tacos mexicanos</h3>
+                        <p>tres tacos, con carne de res, cilantro, cebolla morada, y salsa picante.</p>
+                        <span class="Price">$25.000</span>
+                        <button class="order-btn">Agregar al Carrito</button>
                     </div>
                 </div>
             </div>
     </section>
-    <!--Seccion de promociones-->
+    <!--seccion de promciones-->
     <section id="Promociones" class="promo-section">
         <h2 class="section-title">Promociones Especiales</h2>
-        <div class="promo-container">
-            <div class="promo-card">
-                <h3>🎉 Combo Familiar</h3>
-                <p>2 hambuerguesas + Pizza Grande + Papas Fristas + 4 Bebidas</p>
-                <span class="prom-price">$50.000</span>
+            <div class="Promo-container">
+
+                <div class="promo-card">
+                    <h3>🎉 Combo Familiar</h3>
+                    <p>Hamburguesas + Pizza Grande + Papas Fritas + 4 Bebids</p>
+                    <span class="Promo-price">%50.000</span>
+                </div>
+
+                <div class="promo-card">
+                    <h3>🍕Martes de Pizza Familiar</h3>
+                    <p>2*1 en Todas las Presentaciones</p>
+                    <span class="Promo-price">!Oferta Limitada!</span>
+                </div>
             </div>
-            <div class="promo-card">
-                <h3>🍕 Martes de Pizza Familiar</h3>
-                <p>2*1 en Todas las presentaciones</p>
-                <span class="prom-price">¡Oferta Limitada!</span>
-            </div>
-        </div>
     </section>
-    <footer id="Contacto">
+    <footer id="contacto">
         <div class="footer-content">
             <div class="footer-section">
                 <h3>Contactenos</h3>
-                <p>📞Telefono: (57)3229158459</p>
-                <p>📧Email: licethnperdomo@gmail.com</p>
+                <p>📞 Telefono:(+57) 3229158459</p>
+                <p>📧Email:licethnperdomo@gmail.com</p>
                 <p>📍Direccion: Carrera 10a#10-22</p>
-            </div>
-            <div class="footer-section">
-                <h3>Horarios</h3>
-                <p>Lunes a Viernes: 6:00pm - 10:00pm</p>
-                <p>Sabados y domingos: 4:00pm - 11:00pm</p>
             </div>
             <div class="footer-section">
                 <h3>Siguenos</h3>
                 <p>
-                    <i class="fa-brands fa-facebook"></i> Facebook 
-                    <i class="fa-brands fa-instagram"></i> Instagram
-                    <i class="fa-brands fa-twitter"></i> Twitter
+                <i class="fa-brands fa-facebook"></i> Facebook
+                <i class="fa-brands fa-instagram"></i> Instagram
+                <i class="fa-brands fa-twitter"></i> Twitter
                 </p>
+
+            </div>
+        <div class="footer-section">
+                <h3>Horarios</h3>
+                <p>Lunes a Viernes: 6:00PM - 10:00PM</p>
+                <p>Sábados y Domingos: 4:00PM - 11:00PM</p>
             </div>
         </div>
+
             <div class="footer-bottom">
-                <p>&copy;2025 Fast Food Paradise. Todo los derechos</p>
+                <p>&copy;2025 Fast Food Paradise. Todos los derechos</p>
             </div>
+            
     </footer>
+    <!-- Contenedor del Toast de Notificación -->
+    <div id="toast" class="toast">Producto agregado</div>
+    <script src="js/carrito.js"></script>
 </body>
 </html>
